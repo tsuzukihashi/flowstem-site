@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; --accent: #0e746c; }
+@media (prefers-color-scheme: dark) { :root { --accent: #3cc9ba; } }
+body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; line-height: 1.7; margin: 0 auto; max-width: 42rem; padding: 1.5rem; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }
+a { color: var(--accent); }
+h1 { line-height: 1.25; }
+footer { margin-top: 3rem; font-size: .85rem; opacity: .7; }
